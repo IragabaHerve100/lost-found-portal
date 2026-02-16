@@ -1,0 +1,138 @@
+/* GENERAL STYLING */
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+/* HEADER */
+header{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+header img{
+    max-width:250px;
+    height:auto;
+}
+
+/* TOP BUTTONS */
+.top-buttons{
+    text-align:center;
+    margin:20px 0;
+}
+
+.top-buttons .btn{
+    padding:10px 25px;
+    text-decoration:none;
+    color:white;
+    border-radius:5px;
+    margin:0 10px;
+    transition:0.3s;
+    display:inline-block;
+}
+
+.lost-btn{
+    background:#dc3545;
+}
+
+.found-btn{
+    background:#198754;
+}
+
+.lost-btn:hover{
+    background:#bb2d3b;
+}
+
+.found-btn:hover{
+    background:#157347;
+}
+
+/* CONTAINER */
+.container{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    padding:0 20px 40px;
+}
+
+/* LOST AND FOUND SECTIONS */
+.lost-section, .found-section{
+    width:48%;
+}
+
+.lost-section h3{
+    background:#dc3545;
+    color:white;
+    padding:10px;
+    text-align:center;
+    border-radius:5px;
+}
+
+.found-section h3{
+    background:#198754;
+    color:white;
+    padding:10px;
+    text-align:center;
+    border-radius:5px;
+}
+
+/* CARDS */
+.card{
+    background:white;
+    padding:10px;
+    margin:15px 0;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-3px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:5px;
+    margin-bottom:10px;
+}
+
+.lost-card{
+    border-left:5px solid #dc3545;
+}
+
+.found-card{
+    border-left:5px solid #198754;
+}
+
+/* SMALL TEXT */
+.card small{
+    display:block;
+    color:#555;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px){
+    .container{
+        flex-direction:column;
+        padding:0 10px;
+    }
+
+    .lost-section, .found-section{
+        width:100%;
+    }
+
+    .top-buttons .btn{
+        margin:5px 0;
+        width:45%;
+    }
+}
+
+@media (max-width: 500px){
+    .top-buttons .btn{
+        width:90%;
+    }
+}
